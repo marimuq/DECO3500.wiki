@@ -31,13 +31,3 @@ Technologies:
 - Facebook events to plan and communicate with friends.
 - Phone notes (or equivalent) to keep track of itinerary.
 
-### Result 3: 
-Age:
-
-Experience:
-
-Pain points:
--
-
-Technologies:
--
