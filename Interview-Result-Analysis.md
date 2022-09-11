@@ -31,3 +31,20 @@ Technologies:
 - Facebook events to plan and communicate with friends.
 - Phone notes (or equivalent) to keep track of itinerary.
 
+
+###Result 3: Emma* (Participant 3)
+Age: 30 (Female)
+
+Experience: Has planned trips to Melbourne & Sydney, Japan. Has co-planned trips to Okinawa, Japan with friends from uni.
+
+Pain points:
+- Disliked advertisements and leading/manoeuvring in the travel agency websites/apps.
+- Relying on a single medium (travel agent) might not be a good idea.
+- Frustrated about where to go when the group has many members.
+- Stressed about inflexibility in booking for an app/website that gathers a list of hotels/ restaurants etc. Localized service is much better.
+- Frustrated by unsolicited feedback 
+
+Technologies:
+- A mobile app that’s provided directly from the hotel or restaurant.
+- Google search to get information about places I decided to visit.
+
