@@ -48,3 +48,15 @@ Technologies:
 - A mobile app that’s provided directly from the hotel or restaurant.
 - Google search to get information about places I decided to visit.
 
+### Result 4: Sam* (Participant 4)
+Age: 30 (Female)
+
+Experience: Has planned trips to interstates and Japan. Has co-planned trips to NSW with family.
+
+Pain points:
+- Frustrated about the sponsored hotels coming up on the front of every page I browse.
+- Frustrated about cooking required during the trip.
+
+Technologies:
+- Google search to get recommendations.
+
