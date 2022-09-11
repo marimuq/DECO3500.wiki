@@ -32,7 +32,7 @@ Technologies:
 - Phone notes (or equivalent) to keep track of itinerary.
 
 
-###Result 3: Emma* (Participant 3)
+### Result 3: Emma* (Participant 3)
 Age: 30 (Female)
 
 Experience: Has planned trips to Melbourne & Sydney, Japan. Has co-planned trips to Okinawa, Japan with friends from uni.
