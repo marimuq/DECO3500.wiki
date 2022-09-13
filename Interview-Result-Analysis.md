@@ -115,3 +115,24 @@ Insights:
 Technologies:
 - Google documents
 - Miro
+
+###Result 8
+
+Result 8:
+Age: 21
+
+Experience: Has travelled to China and domestically to Melbourne and Sydney
+
+Insights:
+- Considers Google Doc as one of the most important platforms to use when travelling, as they use to it to keep all travel information and logistics (booking receipts, airplane tickets, itinerary, important updates such as regulations, etc.)
+- Uses Agoda for accommodation because they value having all accommodation booking in the one place and because a list of important information is listed for each accommodation on Agoda, i,e. distance from airport and bus/train station, whether its in the city centre, how far it is from the major landmarks)
+- A pain point of the user’s current travelling experience with others is that some members of the travel group may be unorganised and haven’t read the itinerary, resulting in conflict as they may disagree with the itinerary when they have already started their trip. 
+- Learned from experience that it is often times beneficial for all parties to split ways for a short duration of the trip so that everyone can experience what they prioritise, or if certain travel group members have different energy levels and budgets. 
+
+Technologies:
+- Google Doc
+- Messenger
+- Agoda 
+- Google search 
+
+
