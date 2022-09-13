@@ -1,7 +1,7 @@
 # Interview Results
 ## Analysis
 
-### Result 1: Zack
+### Result 1: Zack* (Participant 1)
 Age: 26
 
 Experience: Has planned trips to Japan, China, and South Korea. Has co-planned trips to Europe and New Zealand with family.
@@ -16,7 +16,7 @@ Technologies:
 - Excel spreadsheet, to keep track of daily activities and accomodation/s.
 - Google search for recommended places to visit.
 
-### Result 2: Maria
+### Result 2: Maria* (Participant 2)
 Age: 23
 
 Experience: Has planned trips to other cities. Has co-planned a trip to the Philippines with family.
