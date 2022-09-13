@@ -116,9 +116,7 @@ Technologies:
 - Google documents
 - Miro
 
-### Result 8
-
-Result 8:
+### Result 8:
 Age: 21
 
 Experience: Has travelled to China and domestically to Melbourne and Sydney
