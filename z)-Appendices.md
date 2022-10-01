@@ -1,4 +1,4 @@
-## Wireframes
+## Wireframes (Vector)
 [Wireframes (3).pdf](https://github.com/marimuq/DECO3500/files/9689489/Wireframes.3.pdf)
 
 ### Ground Trip Phase
