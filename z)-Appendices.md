@@ -1,6 +1,13 @@
-### Wireframes
+## Wireframes
+[Wireframes (3).pdf](https://github.com/marimuq/DECO3500/files/9689489/Wireframes.3.pdf)
 
-[Wireframes.pdf](https://github.com/marimuq/DECO3500/files/9686898/Wireframes.pdf)
+### Ground Trip Phase
+![Wireframes (1)](https://user-images.githubusercontent.com/4165964/193386586-6b3f0441-6daa-4246-8c77-9c0de4bde3ed.jpg)
 
 
-![Wireframes](https://user-images.githubusercontent.com/4165964/193335377-c35b93ea-ba9c-417c-be35-56129e303672.jpg)
+### Voting on Ground Trip Phase
+![Wireframes (2)](https://user-images.githubusercontent.com/4165964/193386588-2e5425ad-4713-4245-8090-25d216a9691f.jpg)
+
+
+### Branch out on Ground Trip Phase
+![Wireframes (3)](https://user-images.githubusercontent.com/4165964/193386604-4694410f-1538-4166-bfe2-e2b0447c2281.jpg)
