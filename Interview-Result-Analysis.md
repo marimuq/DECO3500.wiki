@@ -13,7 +13,7 @@ Pain points:
 - Language barriers.
 
 Technologies:
-- Excel spreadsheet, to keep track of daily activities and accomodation/s.
+- Excel spreadsheet, to keep track of daily activities and accommodation/s.
 - Google search for recommended places to visit.
 
 ### Result 2: Maria* (Participant 2)
