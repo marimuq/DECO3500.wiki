@@ -1,3 +1,8 @@
+## Interview Result Analysis
+[Link Text](full-URL-of-wiki-page)
+Interview Result Analysis page
+
+
 ## Wireframes (Vector)
 [Wireframes (3).pdf](https://github.com/marimuq/DECO3500/files/9689489/Wireframes.3.pdf)
 
