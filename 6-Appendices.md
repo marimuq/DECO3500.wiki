@@ -1,5 +1,4 @@
-## Interview Result Analysis
-[Link Text](full-URL-of-wiki-page)
+## [Interview Result Analysis](https://github.com/marimuq/DECO3500/wiki/Interview-Result-Analysis)
 Interview Result Analysis page
 
 
