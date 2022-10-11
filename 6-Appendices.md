@@ -2,16 +2,19 @@
 
 ### Initial Prototype
 
-## [Interview Result Analysis](https://github.com/marimuq/DECO3500/wiki/Interview-Result-Analysis)
+### [Interview Result Analysis](https://github.com/marimuq/DECO3500/wiki/Interview-Result-Analysis)
 Interview Result Analysis page
 
 
-## [Interview Testing Plan](https://github.com/marimuq/DECO3500/wiki/Interview-Testing-Plan)
+### [Interview Testing Plan](https://github.com/marimuq/DECO3500/wiki/Interview-Testing-Plan)
 
-## Wireframes (Vector)
+## Project Directions
+
+
+### Wireframes (Vector)
 [Wireframes (3).pdf](https://github.com/marimuq/DECO3500/files/9689489/Wireframes.3.pdf)
 
-### Ground Trip Phase
+#### Ground Trip Phase
 ![Wireframes (1)](https://user-images.githubusercontent.com/4165964/193386586-6b3f0441-6daa-4246-8c77-9c0de4bde3ed.jpg)
 
 
@@ -23,3 +26,5 @@ Interview Result Analysis page
 
 ### Branch out on Ground Trip Phase
 ![Wireframes (3)](https://user-images.githubusercontent.com/4165964/193386604-4694410f-1538-4166-bfe2-e2b0447c2281.jpg)
+
+## User Testing
