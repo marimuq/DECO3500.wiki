@@ -2,6 +2,8 @@
 Interview Result Analysis page
 
 
+## [Interview Testing Plan](https://github.com/marimuq/DECO3500/wiki/Interview-Testing-Plan)
+
 ## Wireframes (Vector)
 [Wireframes (3).pdf](https://github.com/marimuq/DECO3500/files/9689489/Wireframes.3.pdf)
 
