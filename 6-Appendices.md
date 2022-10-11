@@ -1,6 +1,7 @@
 ## Preliminary Research
 
 ### Initial Prototype
+<img width="433" alt="image" src="https://user-images.githubusercontent.com/4165964/194972312-f8af1f47-e084-49ef-8d5f-6b2a817648ff.png">
 
 ### [Interview Result Analysis](https://github.com/marimuq/DECO3500/wiki/Interview-Result-Analysis)
 Interview Result Analysis page
