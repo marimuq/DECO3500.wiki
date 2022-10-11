@@ -1,24 +1,26 @@
-## Preliminary Research
+## Report
 
 ### Initial Prototype
 <img width="433" alt="image" src="https://user-images.githubusercontent.com/4165964/194972312-f8af1f47-e084-49ef-8d5f-6b2a817648ff.png">
 
-### [Interview Result Analysis](https://github.com/marimuq/DECO3500/wiki/Interview-Result-Analysis)
-Interview Result Analysis page
 
+## Preliminary Research
+We have conducted desktop research and interviews in our problem space we have found.
+
+### [Interview Result Analysis](https://github.com/marimuq/DECO3500/wiki/Interview-Result-Analysis)
 
 ### [Interview Testing Plan](https://github.com/marimuq/DECO3500/wiki/Interview-Testing-Plan)
 
 ## Project Directions
-
+In week 8, the feedback received was to focus on the particulars of our app.  We generated the following wireframes and started development on them.
+* Voting
+* Social aspect
 
 ### Wireframes (Vector)
 [Wireframes (3).pdf](https://github.com/marimuq/DECO3500/files/9689489/Wireframes.3.pdf)
 
 #### Ground Trip Phase
 [Wireframes (1)](https://user-images.githubusercontent.com/4165964/193386586-6b3f0441-6daa-4246-8c77-9c0de4bde3ed.jpg)
-
-
 
 ### Voting on Ground Trip Phase
 ![Wireframes (2)](https://user-images.githubusercontent.com/4165964/193386588-2e5425ad-4713-4245-8090-25d216a9691f.jpg)
