@@ -1,15 +1,14 @@
-## Report
-
-### Initial Prototype
-<img width="433" alt="image" src="https://user-images.githubusercontent.com/4165964/194972312-f8af1f47-e084-49ef-8d5f-6b2a817648ff.png">
-
-
 ## Preliminary Research
 We have conducted desktop research and interviews in our problem space we have found.
 
 ### [Interview Result Analysis](https://github.com/marimuq/DECO3500/wiki/Interview-Result-Analysis)
 
 ### [Interview Testing Plan](https://github.com/marimuq/DECO3500/wiki/Interview-Testing-Plan)
+
+## Report
+
+### Initial Prototype
+<img width="433" alt="image" src="https://user-images.githubusercontent.com/4165964/194972312-f8af1f47-e084-49ef-8d5f-6b2a817648ff.png">
 
 ## Project Directions
 In week 8, the feedback received was to focus on the particulars of our app.  We generated the following wireframes and started development on them.
