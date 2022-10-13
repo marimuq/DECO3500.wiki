@@ -2,4 +2,4 @@ how did you tackle this problem? Use images and extended captions to explain the
 relevant theory. 
 
 
-* Research -> prototyping (figma) -> user interviews -> changed our concept -> prototyping (figma) -> user testing -> evaluation
+* Research -> prototyping (figma) -> user interviews -> changed our concept -> prototyping (figma) -> user testing -> evaluation -> functional (coded) prototype - > evaluation
