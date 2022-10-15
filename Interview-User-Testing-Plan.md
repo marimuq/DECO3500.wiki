@@ -11,29 +11,32 @@
 ### Objective: Evaluate the design of Timeline in Flow 1 or Flow 2 in order to choose a user friendly design. What advantage or disadvantage does each design layout/flow have?
 
 #### <Task for users to do in Flow 1 and 2>
-. 
-***Background:*** Users have already decided the ground trip (major city to stay or visit). Now, users want to plan daily activity
-Plan your daily activities for the trip and see the activity detail for decision making
-Note: Flow 1 can be swiped horizontally
 
-***Observation:*** Ask users to “Think Aloud” for each section on each screen (what is meant be?)Take a note on users mistakes/ struggles/ confusions
+***Background:***
+ Users have already decided the ground trip (major city to stay or visit). Now, users want to plan daily activity
+ Plan your daily activities for the trip and see the activity detail for decision making
+ Note: Flow 1 can be swiped horizontally
 
-Task 1: In Flow 1, please add an activity
-Task 2: In Flow 1, please find the activity details
-Task 3: in Flow 1, please go back to the trip dashboard
+***Observation:***
+ Ask users to “Think Aloud” for each section on each screen (what is meant be?)Take a note on users mistakes/ struggles/ confusions
 
-Task 4: In Flow 2, please add an activity
-Task 5: In Flow 2, please find the activity details
-Task 6: in Flow 2, please go back to the trip dashboard
+ Task 1: In Flow 1, please add an activity
+ Task 2: In Flow 1, please find the activity details
+ Task 3: in Flow 1, please go back to the trip dashboard
 
-Interview:
-(You seemed a bit confused when you tried to move to…) Why is the flow was confusing to you?
-What word/phrase would be to describe each flows/layout?
-Which swipe do you like for a smartphone, horizontal or vertical? How about tablet, Laptop? Why?
-Could you describe overall impression of each flow?
-etc
-etc
-etc
+ Task 4: In Flow 2, please add an activity
+ Task 5: In Flow 2, please find the activity details
+ Task 6: in Flow 2, please go back to the trip dashboard
+
+***Interview:***
+ (You seemed a bit confused when you tried to move to…) Why is the flow was confusing to you?
+ What word/phrase would be to describe each flows/layout?
+ Which swipe do you like for a smartphone, horizontal or vertical?
+ How about tablet, Laptop? Why?
+ Could you describe overall impression of each flow?
+ etc
+ etc
+ etc
 
 
 ## Social Activities A/B Testing & Impression Analysis
