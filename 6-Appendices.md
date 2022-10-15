@@ -33,7 +33,7 @@ In week 8, the feedback received was to focus on the particulars of our app.  We
 <img width="364" alt="image" src="https://user-images.githubusercontent.com/4165964/196000320-a2a7647d-7745-40a8-a5c6-7cb5195af468.png">
 
 #### Ground Trip Phase
-[Wireframes (1)](https://user-images.githubusercontent.com/4165964/193386586-6b3f0441-6daa-4246-8c77-9c0de4bde3ed.jpg)
+![Wireframes (1)](https://user-images.githubusercontent.com/4165964/193386586-6b3f0441-6daa-4246-8c77-9c0de4bde3ed.jpg)
 
 #### Voting on Ground Trip Phase
 ![Wireframes (2)](https://user-images.githubusercontent.com/4165964/193386588-2e5425ad-4713-4245-8090-25d216a9691f.jpg)
