@@ -15,7 +15,7 @@ We have conducted desktop research and interviews in our problem space we have f
 
 ### [Interview Testing Plan](https://github.com/marimuq/DECO3500/wiki/Interview-Testing-Plan)
 
-### [Affinity Diagram](https://miro.com/app/board/uXjVPZX5J4U=/)
+### [Affinity Diagram](https://miro.com/app/board/uXjVPXoITKA=/)
 
 
 ## Project Directions
