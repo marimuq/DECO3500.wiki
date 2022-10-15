@@ -6,7 +6,7 @@
 
 ## Adding Activities A/B Testing & Task Analysis
 
-[Adding Activties Tested Task Flows on Figma](https://www.figma.com/proto/NNR9aQrWtMj4edLybWHWfI/App-User-Testing?node-id=0%3A1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=35%3A998&show-proto-sidebar=1)
+[Adding Activties Tested Task Flows in Figma](https://www.figma.com/proto/NNR9aQrWtMj4edLybWHWfI/App-User-Testing?node-id=0%3A1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=35%3A998&show-proto-sidebar=1)
 
 ### Objective
 Evaluate the design of Timeline in Flow 1 and Flow 2 in order to choose a user friendly design. <br />
