@@ -49,7 +49,7 @@ In week 8, the feedback received was to focus on the particulars of our app.  We
 
 ## Appendix D: User Testing in Figma
 
-### Interview User Testing Plan
+### [Interview User Testing Plan](https://github.com/marimuq/DECO3500/wiki/Interview-User-Testing-Plan)
 
 ### Interview User Testing Results & Analysis
 
