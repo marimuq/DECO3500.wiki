@@ -22,8 +22,8 @@ In week 8, the feedback received was to focus on the particulars of our app.  We
 * Voting/Timeline
 * Social aspect
 
-### Wireframes (Vector)
-[Wireframes (3).pdf](https://github.com/marimuq/DECO3500/files/9689489/Wireframes.3.pdf)
+### Wireframes (Vector PDF download)
+[Wireframes.pdf](https://github.com/marimuq/DECO3500/files/9792862/Wireframes.pdf)
 
 ### Timeline
 <img width="364" alt="image" src="https://user-images.githubusercontent.com/4165964/196000320-a2a7647d-7745-40a8-a5c6-7cb5195af468.png">
@@ -39,5 +39,8 @@ In week 8, the feedback received was to focus on the particulars of our app.  We
 
 ### Branch out on Ground Trip Phase
 ![Wireframes (3)](https://user-images.githubusercontent.com/4165964/193386604-4694410f-1538-4166-bfe2-e2b0447c2281.jpg)
+
+
+
 
 ## User Testing
