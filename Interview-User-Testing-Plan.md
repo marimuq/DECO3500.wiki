@@ -1,4 +1,4 @@
-# User Testing Plan (Week10)
+# User Testing Plan
 
 * Adding Activities A/B Testing & Task Analysis
 * Social Activities A/B Testing & Impression Analysis
