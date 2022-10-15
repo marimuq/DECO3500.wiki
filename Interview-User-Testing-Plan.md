@@ -19,25 +19,26 @@ Evaluate the design of Timeline in Flow 1 or Flow 2 in order to choose a user fr
 <br />Note: Flow 1 can be swiped horizontally
 
 ***Observation:***
- Ask users to “Think Aloud” for each section on each screen (what is meant be?)Take a note on users mistakes/ struggles/ confusions
+* Ask users to “Think Aloud” for each section on each screen (what is meant be?)
+* Take a note on users mistakes/ struggles/ confusions
 
- Task 1: In Flow 1, please add an activity
- Task 2: In Flow 1, please find the activity details
- Task 3: in Flow 1, please go back to the trip dashboard
-
- Task 4: In Flow 2, please add an activity
- Task 5: In Flow 2, please find the activity details
- Task 6: in Flow 2, please go back to the trip dashboard
+ Task 1: In Flow 1, please add an activity<br />
+ Task 2: In Flow 1, please find the activity details<br />
+ Task 3: in Flow 1, please go back to the trip dashboard<br />
+<br />
+ Task 4: In Flow 2, please add an activity<br />
+ Task 5: In Flow 2, please find the activity details<br />
+ Task 6: in Flow 2, please go back to the trip dashboard<br />
 
 ***Interview:***
- (You seemed a bit confused when you tried to move to…) Why is the flow was confusing to you?
- What word/phrase would be to describe each flows/layout?
- Which swipe do you like for a smartphone, horizontal or vertical?
- How about tablet, Laptop? Why?
- Could you describe overall impression of each flow?
- etc
- etc
- etc
+* (You seemed a bit confused when you tried to move to…) Why is the flow was confusing to you?
+* What word/phrase would be to describe each flows/layout?
+* Which swipe do you like for a smartphone, horizontal or vertical?
+* How about tablet, Laptop? Why?
+* Could you describe overall impression of each flow?
+* etc
+* etc
+* etc
 
 
 ## Social Activities A/B Testing & Impression Analysis
