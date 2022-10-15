@@ -26,6 +26,10 @@ In week 8, the feedback received was to focus on the particulars of our app.  We
 ### Ideation Feedback Notes
 [Ideation Feedback Notes.pdf](https://github.com/marimuq/DECO3500/files/9792892/Ideation.Feedback.Notes.pdf)
 
+#### Sketch
+<img width="546" alt="image" src="https://user-images.githubusercontent.com/4165964/196003853-8223a1d8-bce5-4437-8959-6419d891dff3.png">
+
+
 ### Wireframes (Vector PDF download)
 [Wireframes.pdf](https://github.com/marimuq/DECO3500/files/9792862/Wireframes.pdf)
 
