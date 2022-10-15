@@ -8,7 +8,8 @@
 
 [Figma Adding Activties](https://www.figma.com/proto/NNR9aQrWtMj4edLybWHWfI/App-User-Testing?node-id=0%3A1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=35%3A998&show-proto-sidebar=1)
 
-### Objective: Evaluate the design of Timeline in Flow 1 or Flow 2 in order to choose a user friendly design. What advantage or disadvantage does each design layout/flow have?
+### Objective
+Evaluate the design of Timeline in Flow 1 or Flow 2 in order to choose a user friendly design. What advantage or disadvantage does each design layout/flow have?
 
 #### <Task for users to do in Flow 1 and 2>
 
