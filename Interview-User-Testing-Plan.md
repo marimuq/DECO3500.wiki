@@ -61,7 +61,7 @@ What advantage or disadvantage does each design layout/flow have? What aspect of
 Task 1: in Flow 1, please find the local expert’s details<br />
 Task 2: in Flow 2, please find the activity details<br />
 
-***Interview: ***
+***Interview:***
 * (You seemed a bit confused when you tried to move to…) Why is the flow was confusing to you?
 * What kind of social activity would you expect from this?
 * Is the expectation you said what you might want for a group travelling? 
