@@ -5,23 +5,18 @@
 * Ground Flow Task Analysis & Voting A/B Testing
 
 ## Adding Activities A/B Testing & Task Analysis
-### 
 
+[Figma Adding Activties](https://www.figma.com/proto/NNR9aQrWtMj4edLybWHWfI/App-User-Testing?node-id=0%3A1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=35%3A998&show-proto-sidebar=1)
 
+### Objective: Evaluate the design of Timeline in Flow 1 or Flow 2 in order to choose a user friendly design. What advantage or disadvantage does each design layout/flow have?
 
-https://www.figma.com/proto/NNR9aQrWtMj4edLybWHWfI/App-User-Testing?node-id=0%3A1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=35%3A998&show-proto-sidebar=1
-
-Objective: 
-Evaluate the design of Timeline in Flow 1 or Flow 2 in order to choose a user friendly design. What advantage or disadvantage does each design layout/flow have?
-
-<Task for users to do in Flow 1 and 2>
-Background: 
-Users have already decided the ground trip (major city to stay or visit). Now, users want to plan daily activity
+#### <Task for users to do in Flow 1 and 2>
+. 
+***Background:*** Users have already decided the ground trip (major city to stay or visit). Now, users want to plan daily activity
 Plan your daily activities for the trip and see the activity detail for decision making
 Note: Flow 1 can be swiped horizontally
 
-Observation: Ask users to “Think Aloud” for each section on each screen (what is meant be?)
-Take a note on users mistakes/ struggles/ confusions
+***Observation:*** Ask users to “Think Aloud” for each section on each screen (what is meant be?)Take a note on users mistakes/ struggles/ confusions
 
 Task 1: In Flow 1, please add an activity
 Task 2: In Flow 1, please find the activity details
@@ -43,20 +38,19 @@ etc
 
 ## Social Activities A/B Testing & Impression Analysis
 
-https://www.figma.com/proto/NNR9aQrWtMj4edLybWHWfI/App-User-Testing?node-id=1%3A2&scaling=scale-down&page-id=1%3A2&starting-point-node-id=37%3A1627&show-proto-sidebar=1
+[Figma Social Activities](https://www.figma.com/proto/NNR9aQrWtMj4edLybWHWfI/App-User-Testing?node-id=1%3A2&scaling=scale-down&page-id=1%3A2&starting-point-node-id=37%3A1627&show-proto-sidebar=1)
 
-Objective: Evaluate the design of social activity in Flow 1 or Flow 2 in order to choose a user friendly design. What advantage or disadvantage does each design layout/flow have? What aspect of social attractions would users can find?
+### Objective: Evaluate the design of social activity in Flow 1 or Flow 2 in order to choose a user friendly design. What advantage or disadvantage does each design layout/flow have? What aspect of social attractions would users can find?
 
-<Task for users to do in Flow 1 and 2>
-Background: Users want to gain information from locals
+#### <Task for users to do in Flow 1 and 2>
+***Background:*** Users want to gain information from locals
 
-Observation: Ask users to “Think Aloud” for each section on each screen (what is meant be?)
-Take a note on users mistakes/ struggles/ confusions (for later interview)
+***Observation:*** Ask users to “Think Aloud” for each section on each screen (what is meant be?). Take a note on users mistakes/ struggles/ confusions (for later interview)
 
 Task 1: in Flow 1, please find the local expert’s details
 Task 2: in Flow 2, please find the activity details
 
-Interview: 
+***Interview: ***
 (You seemed a bit confused when you tried to move to…) Why is the flow was confusing to you?
 What kind of social activity would you expect from this?
 Is the expectation you said what you might want for a group travelling? 
