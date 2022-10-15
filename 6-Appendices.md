@@ -15,8 +15,7 @@ We have conducted desktop research and interviews in our problem space we have f
 
 ### [Interview Testing Plan](https://github.com/marimuq/DECO3500/wiki/Interview-Testing-Plan)
 
-### [Affinity Diagram](https://miro.com/app/board/uXjVPXoITKA=/)
-
+### [Affinity Diagram (week7-8)](https://miro.com/app/board/uXjVPXoITKA=/)
 
 ## Project Directions
 In week 8, the feedback received was to focus on the particulars of our app.  We generated the following wireframes and started development on them.
