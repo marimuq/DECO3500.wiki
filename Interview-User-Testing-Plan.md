@@ -14,9 +14,9 @@ Evaluate the design of Timeline in Flow 1 or Flow 2 in order to choose a user fr
 #### <Task for users to do in Flow 1 and 2>
 
 ***Background:***
- Users have already decided the ground trip (major city to stay or visit). Now, users want to plan daily activity
- Plan your daily activities for the trip and see the activity detail for decision making
- Note: Flow 1 can be swiped horizontally
+* Users have already decided the ground trip (major city to stay or visit). Now, users want to plan daily activity
+* Plan your daily activities for the trip and see the activity detail for decision making
+Note: Flow 1 can be swiped horizontally
 
 ***Observation:***
  Ask users to “Think Aloud” for each section on each screen (what is meant be?)Take a note on users mistakes/ struggles/ confusions
