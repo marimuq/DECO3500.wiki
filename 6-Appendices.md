@@ -29,7 +29,6 @@ In week 8, the feedback received was to focus on the particulars of our app.  We
 #### Sketch
 <img width="546" alt="image" src="https://user-images.githubusercontent.com/4165964/196003853-8223a1d8-bce5-4437-8959-6419d891dff3.png">
 
-
 ### Wireframes (Vector PDF download)
 [Wireframes.pdf](https://github.com/marimuq/DECO3500/files/9792862/Wireframes.pdf)
 
@@ -42,6 +41,7 @@ In week 8, the feedback received was to focus on the particulars of our app.  We
 #### Voting on Ground Trip Phase
 ![Wireframes (2)](https://user-images.githubusercontent.com/4165964/193386588-2e5425ad-4713-4245-8090-25d216a9691f.jpg)
 
+#### GoBack arrow movement
 <img width="312" alt="small details" src="https://user-images.githubusercontent.com/4165964/193392391-1b2dedc0-6089-4d71-a46f-ac446ba5d3a5.png">
 
 #### Branch out on Ground Trip Phase
