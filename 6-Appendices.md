@@ -17,30 +17,32 @@ We have conducted desktop research and interviews in our problem space we have f
 
 ### [Affinity Diagram (week7-8)](https://miro.com/app/board/uXjVPXoITKA=/)
 
-## Project Directions
-In week 8, the feedback received was to focus on the particulars of our app.  We generated the following wireframes and started development on them.
+## Appendix C: Project Direction (week8-9)
+
+In week 8, the feedback received was to focus on the particulars of our app.  We generated wireframes and started development on the following aspects.
 * Voting/Timeline
 * Social aspect
+
+### Ideation Feedback Notes
+[Ideation Feedback Notes.pdf](https://github.com/marimuq/DECO3500/files/9792892/Ideation.Feedback.Notes.pdf)
 
 ### Wireframes (Vector PDF download)
 [Wireframes.pdf](https://github.com/marimuq/DECO3500/files/9792862/Wireframes.pdf)
 
-### Timeline
+#### Timeline
 <img width="364" alt="image" src="https://user-images.githubusercontent.com/4165964/196000320-a2a7647d-7745-40a8-a5c6-7cb5195af468.png">
-
 
 #### Ground Trip Phase
 [Wireframes (1)](https://user-images.githubusercontent.com/4165964/193386586-6b3f0441-6daa-4246-8c77-9c0de4bde3ed.jpg)
 
-### Voting on Ground Trip Phase
+#### Voting on Ground Trip Phase
 ![Wireframes (2)](https://user-images.githubusercontent.com/4165964/193386588-2e5425ad-4713-4245-8090-25d216a9691f.jpg)
 
 <img width="312" alt="small details" src="https://user-images.githubusercontent.com/4165964/193392391-1b2dedc0-6089-4d71-a46f-ac446ba5d3a5.png">
 
-### Branch out on Ground Trip Phase
+#### Branch out on Ground Trip Phase
 ![Wireframes (3)](https://user-images.githubusercontent.com/4165964/193386604-4694410f-1538-4166-bfe2-e2b0447c2281.jpg)
 
+## User Testing (Week10) in Figma
 
 
-
-## User Testing
