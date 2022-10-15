@@ -1,14 +1,21 @@
-## Preliminary Research & Report (Week6-7)
+Project walk-through
+
+## Appendix A: Preliminary Research & Report (Week6-7)
 We have conducted desktop research and interviews in our problem space we have found.
 
-### Initial Prototype (Week7)
+### Meeting (Week6)
+- project direction: streamlined app especially for finance, planning and timeline
+
+### Initial Prototype & Report Submission (Week7)
 <img width="433" alt="image" src="https://user-images.githubusercontent.com/4165964/194972312-f8af1f47-e084-49ef-8d5f-6b2a817648ff.png">
 
-## Interview Survey about our problem space
+## Appendix B: Interview Survey about our problem space (Week7)
 
 ### [Interview Result Analysis](https://github.com/marimuq/DECO3500/wiki/Interview-Result-Analysis)
 
 ### [Interview Testing Plan](https://github.com/marimuq/DECO3500/wiki/Interview-Testing-Plan)
+
+### [Affinity Diagram](https://miro.com/app/board/uXjVPZX5J4U=/)
 
 
 ## Project Directions
