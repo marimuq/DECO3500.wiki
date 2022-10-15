@@ -9,7 +9,7 @@ We have conducted desktop research and interviews in our problem space we have f
 ### Initial Prototype & Report Submission (Week7)
 <img width="433" alt="image" src="https://user-images.githubusercontent.com/4165964/194972312-f8af1f47-e084-49ef-8d5f-6b2a817648ff.png">
 
-## Appendix B: Interview Survey about our problem space (Week7)
+## Appendix B: Interview Survey on our problem space (Week7)
 
 ### [Interview Result Analysis](https://github.com/marimuq/DECO3500/wiki/Interview-Result-Analysis)
 
