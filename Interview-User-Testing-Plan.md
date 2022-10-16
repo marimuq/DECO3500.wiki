@@ -10,7 +10,7 @@
 
 ### Objective
 Evaluate the design of Timeline in Flow 1 and Flow 2 in order to choose a user friendly design. <br />
-Discover the advantages and disadvantages does each design layout/flow have?
+Discover the advantages and disadvantages each design layout/flow has.
 
 #### <Task for users to do in Flow 1 and 2>
 
@@ -48,7 +48,8 @@ Discover the advantages and disadvantages does each design layout/flow have?
 
 ### Objective
 Evaluate the design of social activity in Flow 1 and Flow 2 in order to choose a user friendly design.<br />
-What advantage or disadvantage does each design layout/flow have? What aspect of social attractions would users can find?
+What advantage or disadvantage does each design layout/flow have?<br />
+What aspect of social attractions would users can find?
 
 #### <Task for users to do in Flow 1 and 2>
 ***Background:***
