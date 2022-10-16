@@ -116,4 +116,9 @@ Flow 4:
 I like the timeline, not sure what the tick and cross denote , is it if I'm attending or not?
 
 ## Analysis
-### 
+
+**Adding Activities A/B Testing & Task Analysis**
+![User Test Analysis](https://user-images.githubusercontent.com/4165964/196027709-f059260f-d139-415e-a859-bad079dd5953.jpg)
+
+
+
