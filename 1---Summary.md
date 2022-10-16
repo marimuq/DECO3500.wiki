@@ -6,7 +6,7 @@ From our initial research and feedback gathered, the inconvenience of collecting
 
 ## Opportunity space 
 
-After a several existing technologies have been investigated, the AmigoGo app was chosen for our basis to the second concept. However, the limited feedback on the app made our exploration journey to find opportunities in its user experience. Secondly, another opportunity space that can be found in the decision-making process is to apply the individual satisfaction with a group choice (reference), which can be made complex or simple but intuitive with our visual representation of timeline. Lastly but not least, how the social integration in group travelling can enhance travellers’ experience and the value of our app can be probed to lead further opportunities.   
+After a several existing technologies have been investigated, the AmigoGo app was chosen for our basis to the second concept. However, the limited feedback on the app made our exploration journey to find opportunities in its user experience. Secondly, another opportunity space that can be found in the decision-making process is to apply the individual satisfaction with a group choice (Delic & Niedhardt, 2017), which can be made complex or simple but intuitive with our visual representation of timeline. Lastly but not least, how the social integration in group travelling can enhance travellers’ experience and the value of our app can be probed to lead further opportunities.   
 
 (104 words)
 
