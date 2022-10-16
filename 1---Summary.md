@@ -12,8 +12,6 @@ After a several existing technologies have been investigated, the AmigoGo app wa
 
 ## How we incorporated them into our prototype
 
-After we received to narrow down our project scope, target audience, problem and opportunity space have been refined.  With our ideation, wireframes have been created and prototypes for user testing have been generated while the development of functional and interactive prototype are being initiated.  The takeaways from our user testing for the second concept will be incorporated and that are:
-* Timeline & Voting feature
-* Local offers in Activity feature
+After we received to narrow down our project scope, target audience has redefined as a group consists of 3-4 people who are 20-25 years of age.  With our ideation, wireframes have been created and prototypes for user testing have been generated while development of functional and interactive prototype has been initiated.  The takeaways from our user testing for the second concept are shown in Appendix
 
 (71 words)
