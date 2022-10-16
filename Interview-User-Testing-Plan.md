@@ -12,7 +12,7 @@
 Evaluate the design of Timeline in Flow 1 and Flow 2 in order to choose a user friendly design. <br />
 Discover the advantages and disadvantages each design layout/flow has.
 
-#### <Task for users to do in Flow 1 and 2>
+***<Task for users to do in Flow 1 and 2>***
 
 ***Background:***
 * Users have already decided the ground trip (major city to stay or visit). Now, users want to plan daily activity
@@ -51,7 +51,7 @@ Evaluate the design of social activity in Flow 1 and Flow 2 in order to choose a
 What advantage or disadvantage does each design layout/flow have?<br />
 What aspect of social attractions would users can find?
 
-#### <Task for users to do in Flow 1 and 2>
+***<Task for users to do in Flow 1 and 2>***
 ***Background:***
 * Users want to gain information from locals
 
@@ -85,7 +85,7 @@ Task 2: in Flow 2, please find the activity details<br />
 * Ask users to “Think Aloud” for each section on each screen (what is meant be?)
 * Take a note on users mistakes/ struggles/ confusions (for later interview)
 
-#### <Task 1: in Flow 1>
+***<Task 1: in Flow 1>***
 ***Background:*** 
 * Explain users the purpose of this app
 * Ask users to go through onboarding flow
@@ -100,7 +100,7 @@ Task 2: in Flow 2, please find the activity details<br />
 * What was your overall impression?
 * etc
 
-#### <Task 2: in Flow 2 & 3 (Complex version of voting and customising)>
+***<Task 2: in Flow 2 & 3 (Complex version of voting and customising)>***
 ***Background:***
 * Explain users that voting can be done after everyone nominated (in Flow 2) & users can customise even after voting closed (in Flow 3)
 * Ask users to go through voting flow and customising flow in Flow 2 & 3.
@@ -115,7 +115,7 @@ Task 2: in Flow 2, please find the activity details<br />
 * Is there any concerns that can be raised when you plan a group travelling with this voting/ customising flow?
 * etc
 
-#### <Task 3: in Flow 4 (Simple version of voting and customising)>
+***<Task 3: in Flow 4 (Simple version of voting and customising)>***
 ***Background:***
 * Explain users the intent is the same from the previous in Flow 2 & 3
 * Ask users to vote and customise in Flow 4
