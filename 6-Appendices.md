@@ -51,7 +51,7 @@ In week 8, the feedback received was to focus on the particulars of our app.  We
 #### Branch out on Ground Trip Phase
 ![Wireframes (3)](https://user-images.githubusercontent.com/4165964/193386604-4694410f-1538-4166-bfe2-e2b0447c2281.jpg)
 
-## Appendix D: User Testing in Figma
+## Appendix D: User Testing in Figma (Week10-11)
 
 ### [Interview User Testing Plan (Concept 2)](https://github.com/marimuq/DECO3500/wiki/Interview-User-Testing-Plan-(Concept-2))
 
