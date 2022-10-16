@@ -3,7 +3,7 @@
 ## Result
 **Adding Activities A/B Testing & Task Analysis**
 
-*** Participant 1**
+* ** Participant 1**
 
 Flow 1: (The participant was stuck on the itinerary screen) The plus [+] mark was at first bit confusing. Probably it was because the screen did not look like where you can plan. However, once I got explained how to use it, it looked in fact very useful.<br />
 Flow 2:Since I already knew the plus [+] to press to add in Flow 1, I knew how to add in Flow 2. 
@@ -14,23 +14,12 @@ I pressed "search" immediately. I just thought the app wanted me to search and s
 
 Participant was a bit confused as to which section to press in the home screen - when asked why they said they were expecting an "add activity" button
 
-
-**Social Activities A/B Testing & Impression Analysis**
-**Ground Flow Task Analysis & Voting A/B Testing**
-
-			
-
-**Social Activities A/B Testing & Impression Analysis**
-**Ground Flow Task Analysis & Voting A/B Testing**
-
-
-### Participant 3
-
-**Adding Activities A/B Testing & Task Analysis**
+* **Participant 3**
 setup is confusing
 
 **Social Activities A/B Testing & Impression Analysis**
 **Ground Flow Task Analysis & Voting A/B Testing**
+
 
 
 ## Analysis
