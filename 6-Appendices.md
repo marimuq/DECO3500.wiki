@@ -17,7 +17,7 @@ We have conducted desktop research and interviews in our problem space we have f
 
 ### [Interview Testing Plan (Concept-1)](https://github.com/marimuq/DECO3500/wiki/Interview-Testing-Plan-(Concept-1))
 
-### [Affinity Diagram (week7-8)](https://miro.com/app/board/uXjVPXoITKA=/)
+### [Affinity Diagram (week7-8) on Miro](https://miro.com/app/board/uXjVPXoITKA=/)
 
 ## Appendix C: Project Direction (week8-9)
 
