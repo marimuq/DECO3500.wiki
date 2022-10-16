@@ -2,8 +2,12 @@
 hogehgoehgoeho<br />
 
 ## Problem space 
-hogoehgoehgo<br />
+
 Our problem space would be a bit different now from the previous assessment
+
+
+
+
 ## Opportunity space 
 hgoehgoehgoe<br />
 
