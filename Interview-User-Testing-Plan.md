@@ -8,9 +8,9 @@
 
 [Adding Activties Tested Task Flows in Figma](https://www.figma.com/proto/NNR9aQrWtMj4edLybWHWfI/App-User-Testing?node-id=0%3A1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=35%3A998&show-proto-sidebar=1)
 
-### Objective
-Evaluate the design of Timeline in Flow 1 and Flow 2 in order to choose a user friendly design. <br />
-Discover the advantages and disadvantages each design layout/flow has.
+***Objective***
+* Evaluate the design of Timeline in Flow 1 and Flow 2 in order to choose a user friendly design. <br />
+* Discover the advantages and disadvantages each design layout/flow has.
 
 ***<Task for users to do in Flow 1 and 2>***
 
@@ -46,10 +46,10 @@ Discover the advantages and disadvantages each design layout/flow has.
 
 [Social Activities Tested Task Flows in Figma](https://www.figma.com/proto/NNR9aQrWtMj4edLybWHWfI/App-User-Testing?node-id=1%3A2&scaling=scale-down&page-id=1%3A2&starting-point-node-id=37%3A1627&show-proto-sidebar=1)
 
-### Objective
-Evaluate the design of social activity in Flow 1 and Flow 2 in order to choose a user friendly design.<br />
-What advantage or disadvantage does each design layout/flow have?<br />
-What aspect of social attractions would users can find?
+***Objective***
+* Evaluate the design of social activity in Flow 1 and Flow 2 in order to choose a user friendly design.<br />
+* What advantage or disadvantage does each design layout/flow have?<br />
+* What aspect of social attractions would users can find?
 
 ***<Task for users to do in Flow 1 and 2>***
 ***Background:***
@@ -76,7 +76,7 @@ Task 2: in Flow 2, please find the activity details<br />
 
 [Ground Flow & Voting Tested Task Flows in Figma](https://www.figma.com/proto/NNR9aQrWtMj4edLybWHWfI/App-User-Testing?node-id=72%3A7691&scaling=scale-down&page-id=47%3A2021&starting-point-node-id=72%3A7691&show-proto-sidebar=1)
 
-### Objective
+***Objective***
 * Evaluate how the design of an onboarding flow in Flow 1 & 2 are useful and usable, and 
 * Evaluate the voting procedures in Flow 3 or Flow 4 in order to choose a user friendly design. What advantage or disadvantage does each design layout/flow have? 
 * What aspect of social attractions would users can find?
