@@ -118,7 +118,13 @@ I like the timeline, not sure what the tick and cross denote , is it if I'm atte
 ## Analysis
 
 **Adding Activities A/B Testing & Task Analysis**
-![User Test Analysis](https://user-images.githubusercontent.com/4165964/196027709-f059260f-d139-415e-a859-bad079dd5953.jpg)
+
+![User Test Analysis (1)](https://user-images.githubusercontent.com/4165964/196030592-88290b0b-c486-4ced-941a-e5c2bd01f736.jpg)
+
+**Social Activities A/B Testing & Impression Analysis**
+
+
+**Ground Flow Task Analysis & Voting A/B Testing**
 
 
 
