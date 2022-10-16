@@ -11,7 +11,7 @@ We have conducted desktop research and interviews in our problem space we have f
 
 ## Appendix B: Interview Survey on our problem space (Week7)
 
-### [Interview Result Analysis](https://github.com/marimuq/DECO3500/wiki/Interview-Result-Analysis)
+### [Interview Result Analysis (Concept-1)](https://github.com/marimuq/DECO3500/wiki/Interview-Result-Analysis-(Concept-1))
 
 ### [Interview Testing Plan](https://github.com/marimuq/DECO3500/wiki/Interview-Testing-Plan)
 
