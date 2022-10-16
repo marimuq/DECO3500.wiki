@@ -11,9 +11,11 @@ We have conducted desktop research and interviews in our problem space we have f
 
 ## Appendix B: Interview Survey on our problem space (Week7)
 
+### [Digital Ethnography (Concept-1)](https://github.com/marimuq/DECO3500/wiki/Digital-Ethnography-(Concept-1))
+
 ### [Interview Result Analysis (Concept-1)](https://github.com/marimuq/DECO3500/wiki/Interview-Result-Analysis-(Concept-1))
 
-### [Interview Testing Plan](https://github.com/marimuq/DECO3500/wiki/Interview-Testing-Plan)
+### [Interview Testing Plan (Concept-1)](https://github.com/marimuq/DECO3500/wiki/Interview-Testing-Plan-(Concept-1))
 
 ### [Affinity Diagram (week7-8)](https://miro.com/app/board/uXjVPXoITKA=/)
 
