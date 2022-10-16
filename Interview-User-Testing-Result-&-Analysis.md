@@ -15,6 +15,9 @@ I pressed "search" immediately. I just thought the app wanted me to search and s
 ### Participant 2
 
 **Adding Activities A/B Testing & Task Analysis**
+Participant was a bit confused as to which section to press in the home screen - when asked why they said they were expecting an "add activity" button
+			
+
 **Social Activities A/B Testing & Impression Analysis**
 **Ground Flow Task Analysis & Voting A/B Testing**
 
@@ -22,6 +25,8 @@ I pressed "search" immediately. I just thought the app wanted me to search and s
 ### Participant 3
 
 **Adding Activities A/B Testing & Task Analysis**
+setup is confusing
+
 **Social Activities A/B Testing & Impression Analysis**
 **Ground Flow Task Analysis & Voting A/B Testing**
 
