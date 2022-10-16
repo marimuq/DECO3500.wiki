@@ -101,7 +101,7 @@ Task 2: in Flow 2, please find the activity details<br />
 
 #### <Task 2: in Flow 2 & 3 (Complex version of voting and customising)>
 ***Background:***
-* Explain users that voting can be done after everyone nominated (in Flow 2) & users can customise even after voting closed ( in Flow 3)
+* Explain users that voting can be done after everyone nominated (in Flow 2) & users can customise even after voting closed (in Flow 3)
 * Ask users to go through voting flow and customising flow in Flow 2 & 3.
 * If users do not know where to tap, we can explain, and
 * Ask questions about their impression.
