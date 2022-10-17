@@ -11,6 +11,7 @@ Using the relevant information from the previous research, the team brainstormed
 The following framework for designing for co-located interaction was used to guide the functionality. 
 ![image](https://user-images.githubusercontent.com/88036593/196175750-03a36c51-d40a-43ca-9737-60b5da6e6220.png)
 (Lundgren & et al., 2015)
+
 Particularly, aspects from the “social” and “technological” sections were used including the requirement to allow real time editing ability to all users, which was most relevant in the timeline feature where users can see changes made by the other members simultaneously. Another relevant aspect considered by the group was in the “temporal” section where we felt it was the most appropriate to allow the users to control the pace of the application where they could initiate and use the features as they needed. 
 
 Wireframes were again created on Figma for user testing, to validate the new concept and the usability of the UI ([Appendix C](https://github.com/marimuq/DECO3500/wiki/6-Appendices#appendix-c-project-direction-week8-9)).
