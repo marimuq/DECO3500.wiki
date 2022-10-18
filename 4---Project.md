@@ -1,5 +1,3 @@
-Include a list of who did what in the project
-
 <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-ceaecd78-7fff-87d9-2359-b71167eed615"><div dir="ltr" style="margin-left:0pt;" align="left">
