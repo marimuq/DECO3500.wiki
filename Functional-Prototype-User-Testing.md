@@ -94,3 +94,31 @@ I think it would be useful. I think maybe if everything was cleaned up more and 
 **Insights:**
 * Was temporarily confused finding bearings - likely just natural for processing a new app but may still be beneficial to add prompts. The visual fidelity contributes to communnicating functionality.
 * Timeline and voting was the most liked features - user can see themselves using the app if it was more polished
+
+***
+
+**Pariticpant 3: Interview**
+
+**What are your impressions of the app? **
+
+The concept is cool I think.
+
+**How did you find completing the instructions? **
+
+Yeh it was fine. Wasn’t difficult.
+
+**Any points of confusion or things to improve? **
+
+Well not all the inputs were responsive or retained the things I selected which was a bit weird as at times it didn’t feel fully functional.
+
+**From the core features you have seen what do you think about using it while planning in a group? **
+
+Hmm yeh I can see this being used by some people…I feel like it would be better if everything is more visual though.
+
+**Why do you think this way? **
+
+It would make things more intuitive to look at and interact with I feel like. But yeh in terms of the features themselves, I think it would be pretty good, espcially with a fully interactive timeline.
+
+**Insights:**
+* More visual UI would improve percieved functionality and usability
+* Timeline was most liked feature
