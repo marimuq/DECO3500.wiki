@@ -1,16 +1,14 @@
-## 
 
 Talk about for testing feedback is clutter. There were lots of elements (like icons/ flows) that were redundant. Could be reasons like the icon didn’t serve a purpose, did not lead to a different flow, placement/ image not intuitive etc
 
-
-## Task Analysis on Prototype
-
 **Objective**
-
 
 **Procedure**
 
 **Interview**
+
+## Task Analysis on Prototype
+
 
 ### Prototype
 
