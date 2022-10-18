@@ -39,15 +39,33 @@ Interview starting points:
 
 
 ***
-Pariticpant 1: Interview
-**What are your impressions of the app?** Well at first I didn’t really see what was different about it from a normal planning app until you told me it was a group planning app where you can vote on ideas and all that – then it made more sense, I think its pretty cool.
-**How did you find completing the instructions?** Oh uh pretty straightforward, no drama.
-	**Any difficulties and/or points of confusion?** Not really, was pretty simple like I said
-	**What would have improved your flow through the app?** Maybe if the UI was nicer and more responsive, but I’m sure you’ll change that since this is clearly like a prototype.
-	**What specifically would you change?** Well just generally, having animations, the shapes of the icons being a bit more detailed, the colour – actually the colour scheme can be kept simple like it is so that’s not too bad, but just more fidelity all around and responsiveness when I tap things and stuff. 
-**From the core features you have seen what do you think about using it while planning in a group?** I think the voting thing is pretty good. I can definitely see myself using that within a group so long as the function is there and convenient to use. Itll be good for brainstorming.
+**Pariticpant 1: Interview**
 
-Insights: 
+**What are your impressions of the app?** 
+
+Well at first I didn’t really see what was different about it from a normal planning app until you told me it was a group planning app where you can vote on ideas and all that – then it made more sense, I think its pretty cool.
+
+**How did you find completing the instructions?** 
+
+Oh uh pretty straightforward, no drama.
+
+**Any difficulties and/or points of confusion?** 
+
+Not really, was pretty simple like I said
+
+**What would have improved your flow through the app?** 
+
+Maybe if the UI was nicer and more responsive, but I’m sure you’ll change that since this is clearly like a prototype.
+
+**What specifically would you change?**  
+
+Well just generally, having animations, the shapes of the icons being a bit more detailed, the colour – actually the colour scheme can be kept simple like it is so that’s not too bad, but just more fidelity all around and responsiveness when I tap things and stuff. 
+
+**From the core features you have seen what do you think about using it while planning in a group?** 
+
+I think the voting thing is pretty good. I can definitely see myself using that within a group so long as the function is there and convenient to use. Itll be good for brainstorming.
+
+**Insights: **
 * The complete functionality of the app wasn't immediately obvious to the user; may be worth putting in prompts for contexts to show the function of different features particularly the voting feature the first time a user opens the app.
 * More responsive button animations/design, higher general fidelity in UI
 * Simple colour scheme is desired - reduces clutter
