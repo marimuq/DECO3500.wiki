@@ -71,6 +71,8 @@ I think the voting thing is pretty good. I can definitely see myself using that 
 * Simple colour scheme is desired - reduces clutter
 * User can see themselves using the voting function
 
+***
+
 **Pariticpant 2: Interview**
 
 **What are your impressions of the app?** 
@@ -89,6 +91,6 @@ Uh just generally processing what everything is I guess...But I also feel like i
 
 I think it would be useful. I think maybe if everything was cleaned up more and the functionality was fleshed out, it could definitely be useful, especially the timeline with voting and all that. Like if it was a full on professional app to the level of Airbnb or something where it has all the bells and whistles of everything it would definitely be good.
 
-Insights:
+**Insights:**
 * Was temporarily confused finding bearings - likely just natural for processing a new app but may still be beneficial to add prompts. The visual fidelity contributes to communnicating functionality.
 * Timeline and voting was the most liked features - user can see themselves using the app if it was more polished
