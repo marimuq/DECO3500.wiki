@@ -11,7 +11,7 @@ Instruct user to:
 1. Create a trip to Melbourne on the 18th October 2022
 2. Navigate back to the trip board
 3. Access the timeline through the activities section
-
+4. Vote on an activity
 
 **Interview**
 
