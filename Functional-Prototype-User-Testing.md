@@ -65,7 +65,7 @@ Well just generally, having animations, the shapes of the icons being a bit more
 
 I think the voting thing is pretty good. I can definitely see myself using that within a group so long as the function is there and convenient to use. Itll be good for brainstorming.
 
-**Insights: **
+**Insights:**
 * The complete functionality of the app wasn't immediately obvious to the user; may be worth putting in prompts for contexts to show the function of different features particularly the voting feature the first time a user opens the app.
 * More responsive button animations/design, higher general fidelity in UI
 * Simple colour scheme is desired - reduces clutter
