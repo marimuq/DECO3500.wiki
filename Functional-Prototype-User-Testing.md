@@ -70,3 +70,25 @@ I think the voting thing is pretty good. I can definitely see myself using that 
 * More responsive button animations/design, higher general fidelity in UI
 * Simple colour scheme is desired - reduces clutter
 * User can see themselves using the voting function
+
+**Pariticpant 2: Interview**
+
+**What are your impressions of the app?** 
+
+Not bad, pretty bare bones right now but yeh it’s a prototype so makes sense.
+
+**How did you find completing the instructions?** 
+
+Overall wasn’t bad but was a bit confused in the beginning – just for a bit though I was able to find the trip board pretty quickly. But there was that very initial phase of processing what everything was and where I was supposed to go.
+
+**What specifically was confusing and what would improve it?** 
+
+Uh just generally processing what everything is I guess...But I also feel like i'm biased right now considering the lower fidelity of the visuals. I'm sure if everything was super polished it would be more obvious what everything is.
+
+**From the core features you have seen what do you think about using it while planning in a group?** 
+
+I think it would be useful. I think maybe if everything was cleaned up more and the functionality was fleshed out, it could definitely be useful, especially the timeline with voting and all that. Like if it was a full on professional app to the level of Airbnb or something where it has all the bells and whistles of everything it would definitely be good.
+
+Insights:
+* Was temporarily confused finding bearings - likely just natural for processing a new app but may still be beneficial to add prompts. The visual fidelity contributes to communnicating functionality.
+* Timeline and voting was the most liked features - user can see themselves using the app if it was more polished
