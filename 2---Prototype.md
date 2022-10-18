@@ -1,8 +1,8 @@
 Link to the prototype<br />
-Instructions for how to deploy and use it, including any login credentials;
+Instructions for how to deploy and use it.
 
 Accessing Prototype Through Git<br />
-Follow the steps for the development environment for the prototype. This method requires your IDE to be Visual Studio Code.
+Follow the steps for the development environment for the prototype. This method was based on the IDE being Visual Studio Code.
 
 1. Download Flutter SDK and follow the steps for Windows Install.<br />
 https://docs.flutter.dev/get-started/install/windows
