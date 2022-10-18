@@ -99,23 +99,23 @@ I think it would be useful. I think maybe if everything was cleaned up more and 
 
 **Pariticpant 3: Interview**
 
-**What are your impressions of the app? **
+**What are your impressions of the app?**
 
 The concept is cool I think.
 
-**How did you find completing the instructions? **
+**How did you find completing the instructions?**
 
 Yeh it was fine. Wasn’t difficult.
 
-**Any points of confusion or things to improve? **
+**Any points of confusion or things to improve?**
 
 Well not all the inputs were responsive or retained the things I selected which was a bit weird as at times it didn’t feel fully functional.
 
-**From the core features you have seen what do you think about using it while planning in a group? **
+**From the core features you have seen what do you think about using it while planning in a group?**
 
 Hmm yeh I can see this being used by some people…I feel like it would be better if everything is more visual though.
 
-**Why do you think this way? **
+**Why do you think this way?**
 
 It would make things more intuitive to look at and interact with I feel like. But yeh in terms of the features themselves, I think it would be pretty good, espcially with a fully interactive timeline.
 
