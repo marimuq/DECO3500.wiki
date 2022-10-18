@@ -119,3 +119,33 @@ It would make things more intuitive to look at and interact with I feel like. Bu
 **Insights:**
 * More visual UI would improve percieved functionality and usability
 * Timeline was most liked feature
+
+***
+
+**Pariticpant 3: Interview**
+
+**What are your impressions of the app?** 
+
+I think with more fine tuning it could work as a planning app well. Wait so I’d be using this in a group where everyone can see everything right?  **Yes, everyone can add and vote etc. etc.**
+
+**How did you find completing the instructions?** 
+
+It was pretty easy. 
+
+**Any difficulties and/or points of confusion?**
+
+Maybe the trip board settings was a bit confusing at first. **Why?** Like there were some redundant icons like the calendar icon.
+
+**How could it be improved?** 
+
+I think clearing some clutter and making the UI more streamlined would help.
+
+**From the core features you have seen what do you think about using it while planning in a group? **
+
+Its pretty good I think, if you can get everyone on board it could be a good tool. I think particularly, the ability to vote on activities would definitely help make decisions.
+
+**Insights:**
+* User believes voting feature will help make decisions
+* App can only be effective if enough/all of the group members wants to join
+* Redundant icons and UI was slightly confusing
+
