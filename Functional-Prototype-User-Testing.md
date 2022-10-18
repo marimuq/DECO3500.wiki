@@ -122,7 +122,7 @@ It would make things more intuitive to look at and interact with I feel like. Bu
 
 ***
 
-**Pariticpant 3: Interview**
+**Pariticpant 4: Interview**
 
 **What are your impressions of the app?** 
 
