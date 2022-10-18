@@ -140,7 +140,7 @@ Maybe the trip board settings was a bit confusing at first. **Why?** Like there 
 
 I think clearing some clutter and making the UI more streamlined would help.
 
-**From the core features you have seen what do you think about using it while planning in a group? **
+**From the core features you have seen what do you think about using it while planning in a group?**
 
 Its pretty good I think, if you can get everyone on board it could be a good tool. I think particularly, the ability to vote on activities would definitely help make decisions.
 
