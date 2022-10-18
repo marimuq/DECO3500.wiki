@@ -2,9 +2,11 @@
 Talk about for testing feedback is clutter. There were lots of elements (like icons/ flows) that were redundant. Could be reasons like the icon didn’t serve a purpose, did not lead to a different flow, placement/ image not intuitive etc
 
 **Objective**
+
 To determine the usability of the UI, and obtain feedback on the effectiveness of the features in aiding group travel planning.
 
 **Procedure**
+
 Instruct user to:
 1. Create a trip to Melbourne on the 18th October 2022
 2. Navigate back to the trip board
@@ -12,6 +14,7 @@ Instruct user to:
 
 
 **Interview**
+
 Interview starting points:
 
 * What are your impressions of the app?
