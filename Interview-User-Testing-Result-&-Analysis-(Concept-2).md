@@ -129,30 +129,48 @@ Takeaways:
 
 |   | Advantages  | Disadvantages |
 | ------------- | ------------- | ------------- |
-| A  | Looks easy to use<br /> Everyone knows who attends what activity | not used to the horizontal scroll on a smartphone  |
+| A  | Everyone knows who attends what activity | not used to the horizontal scroll on a smartphone  |
 | B  | Being used to use the vertical scroll   | in Wishlist, the content may show unrelated activities for the travel planning  |
 
 ![User Test Analysis (8)](https://user-images.githubusercontent.com/4165964/197011174-d5cc0dd1-3e55-4a6f-b405-9468926b03b8.jpg)
 
 **Social Activities A/B Testing & Impression Analysis**
 
+Task: Add a friend/Order an activity
+
+Takeaways:
+* the idea to make a friend from the locals might lead to untrustworthiness which may lead to an app impression overall. However, having an activity provided by locals might encourage users and locals to engage using an app. 
+* For the purpose of making a friend through an app could be used when inviting friends for a trip such that another feature that can be integrated into which principal users can also invite one or two degree of separation in their friendship for their trip.
+* the word either "Buddy" or "Locals" did not change impression of the feature in great deal.
+
 |   | Advantages  | Disadvantages |
 | ------------- | ------------- | ------------- |
-| A  | Content Cell  | Content Cell  |
-| B  | Content Cell  | Content Cell  |
+| A  | "Buddy" might make an impression featured to a person<br />Could connect as a friend for a trip | might lead to untrustworthiness if there is no rating |
+| B  | "Locals" might make an impression featured to a product as in an activity | might lead to untrustworthiness if there is no rating<br />Encouraging local-micro economy |
 
 ![User Test Analysis (9)](https://user-images.githubusercontent.com/4165964/197011312-30955426-098d-4d50-aa03-97b674836090.jpg)
 
 **Voting A/B Testing**
 
+Task: vote on an activity 
+
+Takeaways: 
+* Voting should be intuitive since that is the key feature in an app
+* Each icon should be clearly defined what is meant for
+* Tutorial step might be need to explain the icons' intent
+
 |   | Advantages  | Disadvantages |
 | ------------- | ------------- | ------------- |
-| A  | Content Cell  | Content Cell  |
-| B  | Content Cell  | Content Cell  |
+| A  |  | Recursive voting/change makes confusing<br /> too many steps makes impression of flow repetitive |
+| B  | Intuitive  | horizontal scroll may not be received well  |
 
 ![User Test Analysis (10)](https://user-images.githubusercontent.com/4165964/197011371-f46bc75c-24e2-46cf-a431-9efb165f9d80.jpg)
 
 **Ground Flow Task Analysis**
+
+Task: open an account
+
+Takeaways: 
 
 ![User Test Analysis (7)](https://user-images.githubusercontent.com/4165964/196038108-b6d15a1d-66c7-482a-a268-5eea9e221386.jpg)
 
