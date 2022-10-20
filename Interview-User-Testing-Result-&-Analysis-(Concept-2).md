@@ -125,7 +125,7 @@ Task: add an activity in timeline
 
 Takeaways:
 * a plus [+] mark was unrecognised as an icon to add an activity. However, after some explanations of an app, participants could easily learn what to do. There might be a need of instructional step before the actual use and after the onboarding process.
-* in terms of the choice between "Search" and "Wishlist", one participant did not recognise what the Wishlist for in the flow so that the latter flow B may need to be dismissed and minimise the choice.
+* in terms of the choice between "Search" and "Wishlist", one participant did not recognise what the Wishlist for in the flow so that the latter flow B may need to be dismissed and minimise the choice. Other participants are also confused in a way they had a couple of path to get to the activity detail information.
 
 |   | Advantages  | Disadvantages |
 | ------------- | ------------- | ------------- |
