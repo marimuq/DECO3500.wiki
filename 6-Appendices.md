@@ -59,6 +59,7 @@ In week 8, the feedback received was to focus on the particulars of our app.  We
 
 ## Appendix E: Hi-Fidelity Interactive Prototype
 
+
 ![](https://i.gyazo.com/7971843fd52c6fc181573e4d97361f4e.png)
 ## Appendix F: Testing with Interactive Prototype
 
