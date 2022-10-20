@@ -130,7 +130,7 @@ Takeaways:
 |   | Advantages  | Disadvantages |
 | ------------- | ------------- | ------------- |
 | A  | Looks easy to use<br /> Everyone knows who attends what activity | not used to the horizontal scroll on a smartphone  |
-| B  | Being used to use the vertical scroll   | Content Cell  |
+| B  | Being used to use the vertical scroll   | in Wishlist, the content may show unrelated activities for the travel planning  |
 
 ![User Test Analysis (8)](https://user-images.githubusercontent.com/4165964/197011174-d5cc0dd1-3e55-4a6f-b405-9468926b03b8.jpg)
 
