@@ -57,8 +57,10 @@ In week 8, the feedback received was to focus on the particulars of our app.  We
 
 ### [Interview User Testing Results & Analysis  (Concept 2)](https://github.com/marimuq/DECO3500/wiki/Interview-User-Testing-Result-&-Analysis-(Concept-2))
 
+## Appendix E: Hi-Fidelity Interactive Prototype
 
-## Appendix E: Testing with Interactive Prototype
+![](https://i.gyazo.com/7971843fd52c6fc181573e4d97361f4e.png)
+## Appendix F: Testing with Interactive Prototype
 
 ### [Functional Prototype User Testing](https://github.com/marimuq/DECO3500/wiki/Functional-Prototype-User-Testing)
 
