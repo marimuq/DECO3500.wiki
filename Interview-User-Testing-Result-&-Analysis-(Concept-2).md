@@ -121,15 +121,36 @@ I like the timeline, not sure what the tick and cross denote , is it if I'm atte
 
 **Adding Activities A/B Testing & Task Analysis**
 
-![User Test Analysis (5)](https://user-images.githubusercontent.com/4165964/196038075-239da80b-991b-47ee-8003-7cff0ec77f8e.jpg)
+Task: add an activity in timeline
+
+Takeaways:
+* a plus [+] mark was unrecognised as an icon to add an activity. However, after some explanations of an app, participants could easily learn what to do. There might be a need of instructional step before the actual use and after the onboarding process.
+* in terms of the choice between "Search" and "Wishlist", one participant did not recognise what the Wishlist for in the flow so that the latter flow B may need to be dismissed and minimise the choice.
+
+|   | Advantages  | Disadvantages |
+| ------------- | ------------- | ------------- |
+| A  | Looks easy to use<br /> Everyone knows who attends what activity | not used to the horizontal scroll on a smartphone  |
+| B  | Being used to use the vertical scroll   | Content Cell  |
+
+![User Test Analysis (8)](https://user-images.githubusercontent.com/4165964/197011174-d5cc0dd1-3e55-4a6f-b405-9468926b03b8.jpg)
 
 **Social Activities A/B Testing & Impression Analysis**
 
-![User Test Analysis (6)](https://user-images.githubusercontent.com/4165964/196038092-c9cfe29e-fd7f-47fb-a669-a08a806704e4.jpg)
+|   | Advantages  | Disadvantages |
+| ------------- | ------------- | ------------- |
+| A  | Content Cell  | Content Cell  |
+| B  | Content Cell  | Content Cell  |
+
+![User Test Analysis (9)](https://user-images.githubusercontent.com/4165964/197011312-30955426-098d-4d50-aa03-97b674836090.jpg)
 
 **Voting A/B Testing**
 
-![User Test Analysis (4)](https://user-images.githubusercontent.com/4165964/196037902-6c603648-c4e6-4192-8590-9a159b22a99b.jpg)
+|   | Advantages  | Disadvantages |
+| ------------- | ------------- | ------------- |
+| A  | Content Cell  | Content Cell  |
+| B  | Content Cell  | Content Cell  |
+
+![User Test Analysis (10)](https://user-images.githubusercontent.com/4165964/197011371-f46bc75c-24e2-46cf-a431-9efb165f9d80.jpg)
 
 **Ground Flow Task Analysis**
 
