@@ -171,6 +171,9 @@ Takeaways:
 Task: open an account
 
 Takeaways: 
+* pretty straightforward so far up to opening up an account
+* needs an explanation why alterations of the itinerary created just then need to be accommodated in the flow
+* simply create a path in the itinerary that is able to alter anytime. 
 
 ![User Test Analysis (7)](https://user-images.githubusercontent.com/4165964/196038108-b6d15a1d-66c7-482a-a268-5eea9e221386.jpg)
 
