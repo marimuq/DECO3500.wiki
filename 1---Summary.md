@@ -12,4 +12,3 @@ Thus, to meet users’ specific needs, the need of visibly representing a travel
 
 After we received to narrow down our project scope, target audience has redefined as a group consists of 3-4 people who are 20-25 years of age.  With our ideation, wireframes have been created and prototypes for user testing have been generated while development of functional and interactive prototype has been initiated.  The takeaways from our user testing for the second concept are shown under [Interview User Testing Result & Analysis (Concept 2)](https://github.com/marimuq/DECO3500/wiki/Interview-User-Testing-Result-&-Analysis-(Concept-2)) in Appendix D. All of our works of initial prototype, wireframes and insights from the user testing contributes to our prototype.
 
-(93 words)
