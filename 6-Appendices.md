@@ -58,9 +58,14 @@ In week 8, the feedback received was to focus on the particulars of our app.  We
 ### [Interview User Testing Results & Analysis  (Concept 2)](https://github.com/marimuq/DECO3500/wiki/Interview-User-Testing-Result-&-Analysis-(Concept-2))
 
 ## Appendix E: Hi-Fidelity Interactive Prototype
-
+[Hi-Fidelity Prototype Pages](https://github.com/marimuq/DECO3500/blob/56248004b2f5bb6934360689432b76b12fbd0e9c/Travel%20Planning.pdf)
+[Interactive Figma Prototype](https://www.figma.com/file/Bw1ogTDat5bTYtdk4YbQ2f/Travel-Planning?node-id=254%3A4806)
 
 ![](https://i.gyazo.com/7971843fd52c6fc181573e4d97361f4e.png)
+![](https://i.gyazo.com/8c3696d6093392e93353b33d1ac67f92.png)
+![](https://i.gyazo.com/86b3c6e682e2da59cfc2e7b878e0dcbc.png)
+![](https://i.gyazo.com/7606d78918fb2e6c008ac8484bf6c3e5.png)
+
 ## Appendix F: Testing with Interactive Prototype
 
 ### [Functional Prototype User Testing](https://github.com/marimuq/DECO3500/wiki/Functional-Prototype-User-Testing)
